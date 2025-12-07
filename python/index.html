@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kids Story Maker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+
+<h1 class="title">Kids Story Maker</h1>
+
+<!-- Music Button -->
+<button id="musicBtn" class="music-btn">🔊 Play Music</button>
+<audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Theme Selection -->
+<h2>Select a Cartoon Theme</h2>
+<div id="themeCards" class="card-container"></div>
+
+<!-- Hero Selection -->
+<h2>Select a Character</h2>
+<div id="heroCards" class="card-container"></div>
+
+<!-- Language Selection -->
+<h2>Select Language</h2>
+<select id="languageSelect" class="language-select">
+    <option value="en">English</option>
+    <option value="ta">Tamil</option>
+</select>
+
+<!-- Generate & Download Buttons -->
+<button id="generateBtn" class="generate-btn" disabled>Generate Story</button>
+<button id="downloadBtn" class="generate-btn" disabled>📄 Download PDF</button>
+
+<!-- Story Output -->
+<div id="story" class="story-box"></div>
+
+<!-- Floating stars -->
+<div class="star" style="top: 20%; left: 10%;"></div>
+<div class="star" style="top: 50%; left: 30%;"></div>
+<div class="star" style="top: 70%; left: 80%;"></div>
+
+<!-- Floating clouds -->
+<div class="cloud" style="top: 10%; animation-duration: 40s;"></div>
+<div class="cloud" style="top: 30%; animation-duration: 50s;"></div>
+<div class="cloud" style="top: 60%; animation-duration: 60s;"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
